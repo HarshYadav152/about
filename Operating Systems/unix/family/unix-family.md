@@ -1,12 +1,16 @@
-## Linux --> Linus Torvalds 
-- a finnish student found linux in 1991
-```bash
-uname -r
-```
+## Linux (1991, Linus Torvalds)
+- Kernel only; distributions combine GNU userland and package managers.
+- Kernel release: `uname -r`
 
-## Solaris / Open Solaris after (Oracle takeoer sun microsystems)
+## Solaris and OpenSolaris/Illumos
+- SunOS (BSD) → Solaris (SVR4). OpenSolaris led to Illumos (community).
+- ZFS, DTrace originated here.
 
-## many BSD `Berkely Software Distribution` derivatives 
-- freeBSD
-- NetBSD
-- OpenBSD
+## BSD family
+- FreeBSD — performance, networking
+- NetBSD — portability across architectures
+- OpenBSD — security focus, clean design
+
+## Other notable Unix-like systems
+- macOS (Darwin: XNU kernel, BSD userland)
+- AIX, HP-UX (commercial Unixes)

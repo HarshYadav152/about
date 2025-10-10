@@ -1,3 +1,11 @@
+## History
+- Created at Bell Labs (1969) by Ken Thompson and Dennis Ritchie; rewritten in C (1973) for portability.
+- Major lineages:
+  - BSD (Berkeley Software Distribution).
+  - System V (AT&T).
+
+Bill Joy (BSD) co-founded Sun Microsystems (1982); SunOS (BSD lineage) later evolved into Solaris (SVR4-based with BSD features).
+
 # an os (Operating System)
 - everyone knows but it is known for multiuser OS
 
