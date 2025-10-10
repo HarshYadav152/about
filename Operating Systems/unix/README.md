@@ -3,7 +3,7 @@
 Short, structured notes about Unix and its ecosystem.
 
 - Overview: [unix.md](./unix.md)
-- Architecture: [architechure/architecture-of-unix.md](./architechure/architecture-of-unix.md)
+- Architecture: [architecture/architecture-of-unix.md](./architechure/architecture-of-unix.md)
 - File system
   - Concepts: [fileSystem/file-system-of-unix.md](./fileSystem/file-system-of-unix.md)
   - Directory layout: [fileSystem/directory-structure.md](./fileSystem/directory-structure.md)
