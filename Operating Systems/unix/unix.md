@@ -1,9 +1,14 @@
 # an os (Operating System)
 - everyone knows but it is known for multiuser OS
 
-1. Kernel --> King Heart who manage hardware.
-2. Shell --> how to talk to the kernel well it tells.
-3. Services --> All other stuff than this like application.
+1. **Kernel** --> King Heart who manage hardware.
+2. **Shell** --> how to talk to the kernel well it tells.
+    - various types of shells some of them are listed below.
+        - The Bourne Shell (`sh`)
+        - Cshell (`csh`)
+        - Bourne Again Shell (`bash`) **popular**
+        - Korn (`krn`)
+3. **Services** --> All other stuff than this like application.
 
 ## All thanks to Ken Thompson at (AT&T) which think about it and release 1st version of the unix in 1969 witten in Assembly language.
 
